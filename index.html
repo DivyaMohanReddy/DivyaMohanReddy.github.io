@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divya Sri Yaredla | Full-Stack Developer & AI/ML Specialist</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Professional portfolio of Divya Sri Yaredla, a skilled Full-Stack Developer and AI/ML Specialist. Explore technical skills, projects, and professional experience.">
+    <meta name="keywords" content="Divya Sri Yaredla, Full-Stack Developer, AI/ML Specialist, React, Python, Django, Deep Learning, CNN, NLP, Portfolio">
+    <meta name="author" content="Divya Sri Yaredla">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Divya Sri Yaredla | Full-Stack Developer & AI/ML Specialist">
+    <meta property="og:description" content="Explore my professional journey, skills, and projects in Full-Stack Web Development and Artificial Intelligence.">
+    <meta property="og:image" content="profile_headshot.png">
+    <meta property="og:url" content="https://github.com/DivyaMohanReddy">
+    
+    <!-- FontAwesome & Custom Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+    <!-- Moving Interactive Grid Overlay -->
+    <div class="grid-overlay" id="interactive-grid"></div>
+
+    <!-- Ambient Glow Effects -->
+    <div class="glow-blob glow-blob-1" aria-hidden="true"></div>
+    <div class="glow-blob glow-blob-2" aria-hidden="true"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="main-header">
+        <div class="container nav-container">
+            <a href="#hero" class="logo" id="nav-logo">
+                <i class="fa-solid fa-code"></i> Divya Sri
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <div class="nav-indicator" id="nav-indicator"></div>
+                </ul>
+            </nav>
+            
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle light/dark theme">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <button class="menu-toggle" id="mobile-menu" aria-label="Open navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="section hero" id="hero">
+        <div class="container hero-grid">
+            <div class="hero-content reveal">
+                <span class="hero-greeting">Welcome to my space</span>
+                <h1 class="hero-title" id="main-heading">Hi, I'm <span>Divya Sri Yaredla</span></h1>
+                <h2 class="hero-subtitle">
+                    I am a <span class="typing-text" id="typed-output">Full-Stack Developer</span><span class="typed-cursor">|</span>
+                </h2>
+                <p class="hero-desc">
+                    I build premium, responsive web applications and implement cutting-edge Artificial Intelligence solutions. Specializing in high-performance web systems and deep learning models.
+                </p>
+                <div class="hero-cta">
+                    <div class="magnetic-wrap">
+                        <a href="#projects" class="btn btn-primary" id="hero-btn-projects">
+                            View Projects <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="magnetic-wrap">
+                        <a href="#contact" class="btn btn-secondary" id="hero-btn-contact">
+                            Let's Connect
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tech Stack & Profile Telemetry Chart Widget -->
+            <div class="hero-visual-col reveal" style="position: relative;">
+                <div class="glass-card telemetry-chart-deck" id="hero-interactive-deck">
+                    <div class="telemetry-scan-line"></div>
+                    <div class="deck-header">
+                        <div class="deck-controls">
+                            <span class="control-dot control-dot--red"></span>
+                            <span class="control-dot control-dot--yellow"></span>
+                            <span class="control-dot control-dot--green"></span>
+                        </div>
+                        <div class="deck-title">SKILLS_TELEMETRY_DASHBOARD</div>
+                        <div class="deck-status">
+                            <span class="status-indicator"></span>
+                            <span class="status-text">SYSTEM_ONLINE</span>
+                        </div>
+                    </div>
+                    <div class="deck-body" style="display: flex; flex-direction: column; align-items: center; padding: 1.5rem; gap: 1rem; background: var(--card-bg-inner-light);">
+                        <div class="hero-profile-container" style="display: flex; gap: 1rem; align-items: center; width: 100%;">
+                            <img src="profile_headshot.png" alt="Divya Sri Portrait Core" style="width: 65px; height: 65px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent-primary);">
+                            <div>
+                                <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--text-primary); margin: 0;">Divya Sri Yaredla</h3>
+                                <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-secondary); font-weight: bold; letter-spacing: 0.5px;">FULL_STACK_AI_ENGINEER</span>
+                            </div>
+                        </div>
+                        <div style="width: 100%; height: 230px; position: relative;">
+                            <canvas id="skillsRadarChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">Discovery</span>
+                <h2 class="section-title" id="about-section-heading">About <span>Me</span></h2>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p class="about-p">
+                        I am a computer science graduate specialized in <strong>Artificial Intelligence and Machine Learning</strong>. My goal is to build beautiful, responsive, and performance-optimized full-stack applications that make a difference.
+                    </p>
+                    <p class="about-p">
+                        During my journey, I've had the privilege of developing AgiTech web portals at <strong>ICRISAT</strong>, optimizing enterprise platforms at <strong>CodeTantra</strong>, and training hundreds of developers in professional programming paradigms. 
+                    </p>
+                    <p class="about-p">
+                        I am constantly bridging the gap between elegant user interfaces and complex data architectures, combining frontend artistry with robust artificial intelligence systems.
+                    </p>
+                    <div class="about-cv-download reveal" style="margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 1rem;">
+                        <div class="magnetic-wrap">
+                            <a href="Resume_Divya_Sri_fullstack.dev.pdf" target="_blank" class="btn btn-primary" id="about-btn-resume-pdf">
+                                <i class="fa-solid fa-file-pdf"></i> Download Resume (PDF)
+                            </a>
+                        </div>
+                        <div class="magnetic-wrap">
+                            <a href="Resume_Divya_Sri_fullstack.dev.md" target="_blank" class="btn btn-secondary" id="about-btn-resume-md">
+                                <i class="fa-solid fa-file-code"></i> View MD Resume
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-stats reveal">
+                    <div class="glass-card stat-card" id="stat-card-experience">
+                        <span class="stat-num">2+</span>
+                        <span class="stat-label">Years of Experience</span>
+                    </div>
+                    <div class="glass-card stat-card" id="stat-card-repos">
+                        <span class="stat-num">6+</span>
+                        <span class="stat-label">GitHub Repositories</span>
+                    </div>
+                    <div class="glass-card stat-card" id="stat-card-students">
+                        <span class="stat-num">100+</span>
+                        <span class="stat-label">Developers Trained</span>
+                    </div>
+                    <div class="glass-card stat-card" id="stat-card-roles">
+                        <span class="stat-num">3+</span>
+                        <span class="stat-label">Roles Completed</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section (Neural Skill Matrix Redesign) -->
+    <section class="section skills" id="skills">
+        <div class="container skills-container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">Expertise</span>
+                <h2 class="section-title" id="skills-section-heading">Technical <span>Skills</span></h2>
+            </div>
+            
+            <div class="skills-tabs reveal">
+                <button class="tab-btn active" data-filter="all" id="skill-tab-all">All</button>
+                <button class="tab-btn" data-filter="frontend" id="skill-tab-frontend">Frontend</button>
+                <button class="tab-btn" data-filter="backend" id="skill-tab-backend">Backend</button>
+                <button class="tab-btn" data-filter="aiml" id="skill-tab-aiml">AI & ML</button>
+                <button class="tab-btn" data-filter="tools" id="skill-tab-tools">Tools</button>
+            </div>
+            
+            <div class="skills-grid reveal">
+                <!-- Frontend Matrix Category -->
+                <div class="glass-card skills-category" id="frontend">
+                    <h3 class="skills-category-title"><i class="fa-solid fa-laptop-code"></i> Frontend Core</h3>
+                    <div class="skills-matrix-list">
+                        <div class="skill-core-module" title="React.js Specialist">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-brands fa-react" style="color:#61dafb"></i> React.js</span>
+                                <span class="skill-module-pct text-success-c">95%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="JavaScript Developer">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-brands fa-square-js" style="color:#f7df1e"></i> JavaScript</span>
+                                <span class="skill-module-pct text-success-c">90%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="HTML5 & CSS3 Design">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-brands fa-html5" style="color:#e34f26"></i> HTML5 / CSS3</span>
+                                <span class="skill-module-pct text-success-c">92%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 92%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="Figma UI/UX Artistry">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-brands fa-figma" style="color:#f24e1e"></i> Figma Design</span>
+                                <span class="skill-module-pct text-primary-c">85%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="Leaflet Geographic Integration">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-solid fa-map" style="color:#199900"></i> Leaflet GIS</span>
+                                <span class="skill-module-pct text-primary-c">88%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 88%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Backend Matrix Category -->
+                <div class="glass-card skills-category" id="backend">
+                    <h3 class="skills-category-title"><i class="fa-solid fa-server"></i> Backend Core</h3>
+                    <div class="skills-matrix-list">
+                        <div class="skill-core-module" title="Python Systems">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-brands fa-python" style="color:#3776ab"></i> Python</span>
+                                <span class="skill-module-pct text-success-c">92%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 92%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="Django REST Framework">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-solid fa-circle-nodes" style="color:#092e20"></i> Django REST</span>
+                                <span class="skill-module-pct text-success-c">90%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="Java Development">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-brands fa-java" style="color:#007396"></i> Java</span>
+                                <span class="skill-module-pct text-primary-c">82%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 82%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="MongoDB Databases">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-solid fa-database" style="color:#47a248"></i> MongoDB</span>
+                                <span class="skill-module-pct text-primary-c">85%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="Firebase Clusters">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-solid fa-fire" style="color:#ffca28"></i> Firebase</span>
+                                <span class="skill-module-pct text-primary-c">88%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 88%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- AI & ML Matrix Category -->
+                <div class="glass-card skills-category" id="aiml">
+                    <h3 class="skills-category-title"><i class="fa-solid fa-brain"></i> Artificial Intelligence</h3>
+                    <div class="skills-matrix-list">
+                        <div class="skill-core-module" title="Deep Learning CNN models">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-solid fa-microchip"></i> Deep Learning</span>
+                                <span class="skill-module-pct text-success-c">94%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 94%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="Convolutional Neural Networks">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-solid fa-network-wired"></i> CNN Ensembles</span>
+                                <span class="skill-module-pct text-success-c">95%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="Natural Language Processing">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-solid fa-language"></i> NLP Summary</span>
+                                <span class="skill-module-pct text-success-c">90%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="Neural Networks Computing">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-solid fa-diagram-project"></i> Neural Nets</span>
+                                <span class="skill-module-pct text-primary-c">86%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 86%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="Large Language Model tuning">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-solid fa-robot"></i> LLMs &amp; RAG</span>
+                                <span class="skill-module-pct text-primary-c">85%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 85%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tools Matrix Category -->
+                <div class="glass-card skills-category" id="tools">
+                    <h3 class="skills-category-title"><i class="fa-solid fa-screwdriver-wrench"></i> Developer Tools</h3>
+                    <div class="skills-matrix-list">
+                        <div class="skill-core-module" title="Android App Development">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-brands fa-android" style="color:#3ddc84"></i> Android Studio</span>
+                                <span class="skill-module-pct text-primary-c">80%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="Linux Operating Systems">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-brands fa-linux" style="color:#f89820"></i> Linux OS</span>
+                                <span class="skill-module-pct text-primary-c">84%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 84%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="Git Version Control">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-brands fa-git-alt" style="color:#f05032"></i> Git / GitHub</span>
+                                <span class="skill-module-pct text-success-c">92%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 92%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="BeautifulSoup Web Scraping">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-solid fa-spider"></i> Web Scraping</span>
+                                <span class="skill-module-pct text-success-c">90%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-core-module" title="Chart.js Visualization libraries">
+                            <div class="skill-module-header">
+                                <span class="skill-module-name"><i class="fa-solid fa-chart-pie" style="color:#ff6384"></i> Chart Libraries</span>
+                                <span class="skill-module-pct text-primary-c">88%</span>
+                            </div>
+                            <div class="skill-module-bar"><div class="skill-module-bar-fill" style="width: 88%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work History Section (Chrono-Telemetry Ledger Redesign) -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">Chronology</span>
+                <h2 class="section-title" id="experience-section-heading">Work <span>History</span></h2>
+            </div>
+            
+            <div class="chrono-ledger reveal">
+                <!-- Fiber Optic Center Beam Line -->
+                <div class="chrono-optic-conduit" aria-hidden="true">
+                    <div class="conduit-pulse"></div>
+                </div>
+                
+                <!-- Telemetry Ledger Card 1 -->
+                <div class="chrono-item" id="exp-icrisat">
+                    <div class="chrono-key-tag">Oct 2025 - May 2026</div>
+                    <div class="glass-card telemetry-log-card">
+                        <div class="telemetry-header">
+                            <div class="telemetry-server">SERVER: icrisat-agitech.org</div>
+                            <div class="telemetry-port">PORT: DRF_React</div>
+                            <div class="telemetry-status"><span class="log-tag log-tag--sec">[ACTIVE]</span></div>
+                        </div>
+                        <div class="telemetry-body">
+                            <h3 class="chrono-role">Fullstack Developer Intern</h3>
+                            <h4 class="chrono-company">ICRISAT</h4>
+                            <ul class="telemetry-desc">
+                                <li><span class="telemetry-tag">[STAMP_01]</span> Built responsive React.js web portals equipped with custom, interactive dashboards and GIS-based map visualizations using Leaflet.</li>
+                                <li><span class="telemetry-tag">[STAMP_02]</span> Successfully integrated APIs for real-time agricultural, climate, and crop analytics.</li>
+                                <li><span class="telemetry-tag">[STAMP_03]</span> Focused on performance optimization, scalable component design, and delivering key features on AgiTech systems.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Telemetry Ledger Card 2 -->
+                <div class="chrono-item" id="exp-codetantra">
+                    <div class="chrono-key-tag">May 2025</div>
+                    <div class="glass-card telemetry-log-card">
+                        <div class="telemetry-header">
+                            <div class="telemetry-server">SERVER: codetantra-ops.net</div>
+                            <div class="telemetry-port">PORT: Portal_Support</div>
+                            <div class="telemetry-status"><span class="log-tag log-tag--sec">[CLOSED]</span></div>
+                        </div>
+                        <div class="telemetry-body">
+                            <h3 class="chrono-role">Frontend Developer &amp; Support Intern</h3>
+                            <h4 class="chrono-company">iLabs Center / CodeTantra</h4>
+                            <ul class="telemetry-desc">
+                                <li><span class="telemetry-tag">[STAMP_01]</span> Assisted in frontend web portal development using HTML, CSS, and modern JavaScript libraries.</li>
+                                <li><span class="telemetry-tag">[STAMP_02]</span> Provided technical operations support, managing web portal features, bug tracking, and code refactoring.</li>
+                                <li><span class="telemetry-tag">[STAMP_03]</span> Conducted performance analysis and verified components under intense user traffic scenarios.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Telemetry Ledger Card 3 -->
+                <div class="chrono-item" id="exp-sgsofttech">
+                    <div class="chrono-key-tag">January 2025</div>
+                    <div class="glass-card telemetry-log-card">
+                        <div class="telemetry-header">
+                            <div class="telemetry-server">SERVER: sgsofttech-edu.in</div>
+                            <div class="telemetry-port">PORT: System_Trainer</div>
+                            <div class="telemetry-status"><span class="log-tag log-tag--sec">[CLOSED]</span></div>
+                        </div>
+                        <div class="telemetry-body">
+                            <h3 class="chrono-role">Technical Trainer</h3>
+                            <h4 class="chrono-company">Manjeera Ternity Corporation / SG Soft Tech</h4>
+                            <ul class="telemetry-desc">
+                                <li><span class="telemetry-tag">[STAMP_01]</span> Delivered technical seminars and code training covering core languages (C, Python).</li>
+                                <li><span class="telemetry-tag">[STAMP_02]</span> Led mock interviews and soft skills workshops to elevate job readiness for university candidates.</li>
+                                <li><span class="telemetry-tag">[STAMP_03]</span> Educated students on system design principles, writing professional business proposals, and mock negotiations.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Telemetry Ledger Card 4 (Education) -->
+                <div class="chrono-item" id="exp-education">
+                    <div class="chrono-key-tag">2022 - 2026</div>
+                    <div class="glass-card telemetry-log-card">
+                        <div class="telemetry-header">
+                            <div class="telemetry-server">SERVER: avn.edu.in</div>
+                            <div class="telemetry-port">PORT: CS_AIML_BTech</div>
+                            <div class="telemetry-status"><span class="log-tag log-tag--sec">[GRADUATED]</span></div>
+                        </div>
+                        <div class="telemetry-body">
+                            <h3 class="chrono-role">B.Tech in Computer Science (AI &amp; ML)</h3>
+                            <h4 class="chrono-company">AVN Institute of Engineering and Technology</h4>
+                            <ul class="telemetry-desc">
+                                <li><span class="telemetry-tag">[GPA]</span> Graduated with an academic performance score of 7.1 / 10.0.</li>
+                                <li><span class="telemetry-tag">[MODULES]</span> Specialized in Deep Learning, Convolutional Neural Networks (CNNs), Natural Language Processing (NLP), and Full-Stack Engineering frameworks.</li>
+                                <li><span class="telemetry-tag">[PROJECTS]</span> Built and published projects combining medical imaging classifications with modern user interfaces.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">Portfolio</span>
+                <h2 class="section-title" id="projects-section-heading">Featured <span>Projects</span></h2>
+            </div>
+            
+            <div class="projects-filter reveal">
+                <button class="project-filter-btn active" data-filter="all" id="project-filter-all">All</button>
+                <button class="project-filter-btn" data-filter="web" id="project-filter-web">Web Dev</button>
+                <button class="project-filter-btn" data-filter="aiml" id="project-filter-aiml">AI & ML</button>
+            </div>
+            
+            <div class="projects-grid reveal">
+                <!-- Project 1 -->
+                <div class="project-card-wrap" data-category="web">
+                    <div class="glass-card project-card" id="project-card-salon">
+                        <div class="project-thumbnail-wrapper">
+                            <div class="browser-device-frame">
+                                <div class="browser-header">
+                                    <div class="browser-actions">
+                                        <span class="action-dot action-dot--close"></span>
+                                        <span class="action-dot action-dot--min"></span>
+                                        <span class="action-dot action-dot--max"></span>
+                                    </div>
+                                    <div class="browser-address-bar">https://github.com/DivyaMohanReddy/salon-booking</div>
+                                    <div class="browser-metrics">
+                                        <span class="metric-tag metric-tag--secure"><i class="fa-solid fa-shield-halved"></i> SECURE</span>
+                                    </div>
+                                </div>
+                                <div class="browser-screen">
+                                    <div class="laser-scanner-beam"></div>
+                                    <img src="salon_booking.png" alt="Salon Booking App UI Mockup">
+                                </div>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://github.com/DivyaMohanReddy" target="_blank" class="project-btn" aria-label="View source code on GitHub"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Salon Booking System</h3>
+                            <p class="project-desc">
+                                A high-end appointment scheduling dashboard. Implements beautiful interactive calendar date-pickers, comprehensive service add-ons, and secure real-time data storage.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">XML</span>
+                                <span class="tech-tag">Firebase</span>
+                            </div>
+                            <div class="project-actions" style="display: flex; gap: 0.75rem; margin-top: 1.25rem;">
+                                <a href="https://github.com/DivyaMohanReddy" target="_blank" class="btn btn-secondary" style="flex: 1; padding: 0.6rem 0.5rem; font-size: 0.78rem; text-align: center; border-radius: 8px; justify-content: center; display: flex; align-items: center; gap: 6px;"><i class="fa-brands fa-github"></i> Repository</a>
+                                <a href="https://github.com/DivyaMohanReddy" target="_blank" class="btn btn-primary" style="flex: 1; padding: 0.6rem 0.5rem; font-size: 0.78rem; text-align: center; border-radius: 8px; justify-content: center; display: flex; align-items: center; gap: 6px;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card-wrap" data-category="aiml">
+                    <div class="glass-card project-card" id="project-card-cancer">
+                        <div class="project-thumbnail-wrapper">
+                            <div class="browser-device-frame">
+                                <div class="browser-header">
+                                    <div class="browser-actions">
+                                        <span class="action-dot action-dot--close"></span>
+                                        <span class="action-dot action-dot--min"></span>
+                                        <span class="action-dot action-dot--max"></span>
+                                    </div>
+                                    <div class="browser-address-bar">https://github.com/DivyaMohanReddy/Breast_cancer_classification</div>
+                                    <div class="browser-metrics">
+                                        <span class="metric-tag metric-tag--secure"><i class="fa-solid fa-shield-halved"></i> SECURE</span>
+                                    </div>
+                                </div>
+                                <div class="browser-screen">
+                                    <div class="laser-scanner-beam"></div>
+                                    <img src="breast_cancer.png" alt="Breast Cancer Classification Dashboard">
+                                </div>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://github.com/DivyaMohanReddy/Breast_cancer_classification" target="_blank" class="project-btn" aria-label="View Breast Cancer Classification repository"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Breast Cancer Classification</h3>
+                            <p class="project-desc">
+                                Deep Learning classification engine. Combines CNNs with pre-trained VGG16 and ResNet50V2 architectures to segment medical imaging and identify cellular pathologies.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">CNN</span>
+                                <span class="tech-tag">VGG16</span>
+                                <span class="tech-tag">Jupyter</span>
+                            </div>
+                            <div class="project-actions" style="display: flex; gap: 0.75rem; margin-top: 1.25rem;">
+                                <a href="https://github.com/DivyaMohanReddy/Breast_cancer_classification" target="_blank" class="btn btn-secondary" style="flex: 1; padding: 0.6rem 0.5rem; font-size: 0.78rem; text-align: center; border-radius: 8px; justify-content: center; display: flex; align-items: center; gap: 6px;"><i class="fa-brands fa-github"></i> Repository</a>
+                                <a href="https://github.com/DivyaMohanReddy/Breast_cancer_classification" target="_blank" class="btn btn-primary" style="flex: 1; padding: 0.6rem 0.5rem; font-size: 0.78rem; text-align: center; border-radius: 8px; justify-content: center; display: flex; align-items: center; gap: 6px;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card-wrap" data-category="aiml">
+                    <div class="glass-card project-card" id="project-card-wordplay">
+                        <div class="project-thumbnail-wrapper">
+                            <div class="browser-device-frame">
+                                <div class="browser-header">
+                                    <div class="browser-actions">
+                                        <span class="action-dot action-dot--close"></span>
+                                        <span class="action-dot action-dot--min"></span>
+                                        <span class="action-dot action-dot--max"></span>
+                                    </div>
+                                    <div class="browser-address-bar">https://github.com/DivyaMohanReddy/wordplay</div>
+                                    <div class="browser-metrics">
+                                        <span class="metric-tag metric-tag--secure"><i class="fa-solid fa-shield-halved"></i> SECURE</span>
+                                    </div>
+                                </div>
+                                <div class="browser-screen">
+                                    <div class="laser-scanner-beam"></div>
+                                    <img src="wordplay.png" alt="Wordplay Text Summarizer GUI">
+                                </div>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://github.com/DivyaMohanReddy" target="_blank" class="project-btn" aria-label="View source code on GitHub"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">WORDPLAY</h3>
+                            <p class="project-desc">
+                                NLP text compression toolkit. Summarizes heavy input text payloads dynamically using custom tokenizers and extracts key lexical statistics and entities.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">NLP</span>
+                                <span class="tech-tag">HTML5 / CSS3</span>
+                            </div>
+                            <div class="project-actions" style="display: flex; gap: 0.75rem; margin-top: 1.25rem;">
+                                <a href="https://github.com/DivyaMohanReddy" target="_blank" class="btn btn-secondary" style="flex: 1; padding: 0.6rem 0.5rem; font-size: 0.78rem; text-align: center; border-radius: 8px; justify-content: center; display: flex; align-items: center; gap: 6px;"><i class="fa-brands fa-github"></i> Repository</a>
+                                <a href="https://github.com/DivyaMohanReddy" target="_blank" class="btn btn-primary" style="flex: 1; padding: 0.6rem 0.5rem; font-size: 0.78rem; text-align: center; border-radius: 8px; justify-content: center; display: flex; align-items: center; gap: 6px;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="project-card-wrap" data-category="web">
+                    <div class="glass-card project-card" id="project-card-utility">
+                        <div class="project-thumbnail-wrapper">
+                            <div class="browser-device-frame">
+                                <div class="browser-header">
+                                    <div class="browser-actions">
+                                        <span class="action-dot action-dot--close"></span>
+                                        <span class="action-dot action-dot--min"></span>
+                                        <span class="action-dot action-dot--max"></span>
+                                    </div>
+                                    <div class="browser-address-bar">https://github.com/DivyaMohanReddy/Utility_web_application</div>
+                                    <div class="browser-metrics">
+                                        <span class="metric-tag metric-tag--secure"><i class="fa-solid fa-shield-halved"></i> SECURE</span>
+                                    </div>
+                                </div>
+                                <div class="browser-screen">
+                                    <div class="laser-scanner-beam"></div>
+                                    <img src="utility_app.png" alt="Utility Web Application Calendar Interface">
+                                </div>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://github.com/DivyaMohanReddy/Utility_web_application" target="_blank" class="project-btn" aria-label="View Utility Web Application repository"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Utility Web Application</h3>
+                            <p class="project-desc">
+                                Enterprise-level scheduling hub allowing seamless appointment management and secure data persistence in a NoSQL environment.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Express.js</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">HTML5 / CSS3</span>
+                            </div>
+                            <div class="project-actions" style="display: flex; gap: 0.75rem; margin-top: 1.25rem;">
+                                <a href="https://github.com/DivyaMohanReddy/Utility_web_application" target="_blank" class="btn btn-secondary" style="flex: 1; padding: 0.6rem 0.5rem; font-size: 0.78rem; text-align: center; border-radius: 8px; justify-content: center; display: flex; align-items: center; gap: 6px;"><i class="fa-brands fa-github"></i> Repository</a>
+                                <a href="https://github.com/DivyaMohanReddy/Utility_web_application" target="_blank" class="btn btn-primary" style="flex: 1; padding: 0.6rem 0.5rem; font-size: 0.78rem; text-align: center; border-radius: 8px; justify-content: center; display: flex; align-items: center; gap: 6px;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Certifications Section -->
+    <section class="section certifications reveal" id="certifications">
+        <div class="container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">Credentials</span>
+                <h2 class="section-title" id="certifications-section-heading">Professional <span>Certifications</span></h2>
+            </div>
+            
+            <div class="certifications-grid">
+                <!-- Cert 1 -->
+                <div class="glass-card cert-card" id="cert-card-deep-learning">
+                    <div class="cert-icon-wrap">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <div class="cert-body">
+                        <h3 class="cert-title">Deep Learning Specialization</h3>
+                        <p class="cert-issuer"><i class="fa-solid fa-award"></i> DeepLearning.AI / Coursera</p>
+                        <p class="cert-desc">Neural Network architectures, hyperparameter optimization, machine learning project structuring, CNNs, and NLP sequence models.</p>
+                        <span class="cert-date">Issued Nov 2024</span>
+                    </div>
+                </div>
+                
+                <!-- Cert 2 -->
+                <div class="glass-card cert-card" id="cert-card-full-stack">
+                    <div class="cert-icon-wrap">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <div class="cert-body">
+                        <h3 class="cert-title">Advanced Full-Stack Developer</h3>
+                        <p class="cert-issuer"><i class="fa-solid fa-award"></i> Udacity / Google Scholars</p>
+                        <p class="cert-desc">Advanced React paradigms, RESTful server construction with Node.js & Django, relational/NoSQL databases, and security compliance.</p>
+                        <span class="cert-date">Issued Jul 2024</span>
+                    </div>
+                </div>
+                
+                <!-- Cert 3 -->
+                <div class="glass-card cert-card" id="cert-card-gis">
+                    <div class="cert-icon-wrap">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <div class="cert-body">
+                        <h3 class="cert-title">GIS Mapping & Spatial Data Integration</h3>
+                        <p class="cert-issuer"><i class="fa-solid fa-award"></i> Esri Academic Partner</p>
+                        <p class="cert-desc">Geospatial query design, rendering interactive map vectors, and leaflet-based agricultural/climatic map interface dashboards.</p>
+                        <span class="cert-date">Issued Mar 2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section class="section publications reveal" id="publications">
+        <div class="container">
+            <div class="section-title-wrap">
+                <span class="section-subtitle">Academic Work</span>
+                <h2 class="section-title" id="publications-section-heading">Publications & <span>Research</span></h2>
+            </div>
+            
+            <div class="publications-grid">
+                <!-- Pub 1 -->
+                <div class="glass-card publication-card" id="pub-card-cnn">
+                    <div class="pub-card-meta">
+                        <span class="publication-badge">Deep Learning</span>
+                        <span class="pub-doi"><i class="fa-solid fa-fingerprint"></i> DOI: 10.5281/zenodo.8041</span>
+                    </div>
+                    <h3 class="publication-title">Breast Cancer Pathology Identification Utilizing Optimized CNN Frameworks</h3>
+                    <p class="publication-authors">Divya Sri Yaredla | AVN Institute of Engineering and Technology</p>
+                    <p class="publication-journal">Published in International Journal of Computer Science &amp; AI Research (2024)</p>
+                    
+                    <div class="pub-drawer-trigger-wrap">
+                        <button class="pub-drawer-trigger" id="trigger-abstract-cnn">
+                            <span class="trigger-label">Read Research Abstract</span> <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="pub-abstract-drawer" id="abstract-cnn" aria-hidden="true">
+                        <p class="pub-abstract-text">
+                            Abstract: This paper presents an optimized convolutional neural network (CNN) pipeline for breast cancer pathology identification. By utilizing pre-trained VGG16 and ResNet50V2 ensembles, we achieve a validation accuracy of 98.42% under binary crossentropy losses. The workflow extracts cellular telemetry features to expedite clinical diagnostic timelines.
+                        </p>
+                    </div>
+                    
+                    <a href="https://github.com/DivyaMohanReddy/Breast_cancer_classification" target="_blank" class="publication-link">
+                        View Research Repository <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+                
+                <!-- Pub 2 -->
+                <div class="glass-card publication-card" id="pub-card-arvr">
+                    <div class="pub-card-meta">
+                        <span class="publication-badge">Interactive Tech</span>
+                        <span class="pub-doi"><i class="fa-solid fa-fingerprint"></i> DOI: 10.1145/3611659</span>
+                    </div>
+                    <h3 class="publication-title">A Review of Immersive Spatial Computing Paradigms in Modern AR &amp; VR Applications</h3>
+                    <p class="publication-authors">Divya Sri Yaredla | ACM Chapter AVNIET</p>
+                    <p class="publication-journal">Presented at National AR/VR Technologies Workshop (2023)</p>
+                    
+                    <div class="pub-drawer-trigger-wrap">
+                        <button class="pub-drawer-trigger" id="trigger-abstract-arvr">
+                            <span class="trigger-label">Read Research Abstract</span> <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="pub-abstract-drawer" id="abstract-arvr" aria-hidden="true">
+                        <p class="pub-abstract-text">
+                            Abstract: This review surveys immersive spatial computing paradigms, tracing their evolutions across augmented reality (AR) and virtual reality (VR) technologies. We analyze spatial tracking constraints, depth-mapping hardware integrations, and user interaction mechanics, providing recommendations for building high-performance modern spatial portals.
+                        </p>
+                    </div>
+                    
+                    <a href="https://github.com/DivyaMohanReddy" target="_blank" class="publication-link">
+                        View Seminar Slides <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-title-wrap reveal">
+                <span class="section-subtitle">Collaborate</span>
+                <h2 class="section-title" id="contact-section-heading">Contact <span>Me</span></h2>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="contact-card-item" id="contact-item-phone">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-text-wrap">
+                            <span class="contact-label">Call Me</span>
+                            <a href="tel:+917013577820" class="contact-value">+91 70135 77820</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card-item" id="contact-item-email">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="contact-text-wrap">
+                            <span class="contact-label">Email Me</span>
+                            <a href="mailto:divyareddyyaredla64@gmail.com" class="contact-value">divyareddyyaredla64@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card-item" id="contact-item-location">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="contact-text-wrap">
+                            <span class="contact-label">Location</span>
+                            <span class="contact-value">Hyderabad, India</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="glass-card contact-form reveal" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="form-name" class="form-label">Full Name</label>
+                        <input type="text" id="form-name" class="form-input" placeholder="Your Name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="form-email" class="form-label">Email Address</label>
+                        <input type="email" id="form-email" class="form-input" placeholder="name@domain.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="form-message" class="form-label">Your Message</label>
+                        <textarea id="form-message" class="form-input" placeholder="Let's build something beautiful..." required></textarea>
+                    </div>
+                    
+                    <div class="magnetic-wrap" style="width: fit-content;">
+                        <button type="submit" class="btn btn-primary" id="form-submit-btn" style="margin-top: 1rem;">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer" id="main-footer">
+        <div class="container footer-container">
+            <div class="social-links">
+                <a href="https://github.com/DivyaMohanReddy" target="_blank" class="social-link" aria-label="Visit my GitHub Profile"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/divya-sri-a8a118271/" target="_blank" class="social-link" aria-label="Visit my LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:divyareddyyaredla64@gmail.com" class="social-link" aria-label="Send me an Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            
+            <p class="footer-copy">&copy; 2026 Divya Sri Yaredla. Built with Passion & Premium Aesthetics.</p>
+        </div>
+    </footer>
+
+
+
+    <!-- Chart.js Library CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
